@@ -27,7 +27,7 @@
 
 <img align="right" width="330" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animated Developer Illustration" />
 
-- 👋 Assalam-o-Alaikum & Welcome! I'm **Samra Amir**, a **Full-Stack Web Developer**, **MERN Stack Specialist**, and **UI/UX Designer**.
+- 👋 Welcome! I'm **Samra Amir**, a **Full-Stack Web Developer**, **MERN Stack Specialist**, and **UI/UX Designer**.
 - 🎓 **BS-IT (Hons)** graduate passionate about turning complex ideas into fast, accessible, and visually refined digital products.
 - 💻 I specialize in building responsive web applications, luxury glassmorphic interfaces, RESTful APIs, and AI-integrated dashboards.
 - 🎨 Obsessed with clean component architecture, pixel-perfect Figma prototypes, and smooth micro-interactions.
